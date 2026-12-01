@@ -726,5 +726,31 @@
       "venta": 34551.01,
       "tickets": 1980
     }
+  },
+  "2026-11": {
+    "Florida Mall": {
+      "venta": 70817.49,
+      "tickets": 4792
+    },
+    "Weston": {
+      "venta": 60929.74,
+      "tickets": 3728
+    },
+    "Vineland": {
+      "venta": 35164.21,
+      "tickets": 2787
+    },
+    "American Dream": {
+      "venta": 61551.63,
+      "tickets": 3441
+    },
+    "Sawgrass": {
+      "venta": 89330.91,
+      "tickets": 5964
+    },
+    "Aventura": {
+      "venta": 35543.65,
+      "tickets": 1987
+    }
   }
 }

@@ -94,5 +94,29 @@
       "Aventura": 28270.18
     },
     "cerrado": "2026-11-01T11:00:20+00:00"
+  },
+  "2026-11": {
+    "desde": "2026-11-01",
+    "hasta": "2026-11-30",
+    "total": 353337.63,
+    "total_anio_anterior": 358469.12,
+    "variacion_pct": -1.43,
+    "por_sucursal": {
+      "Florida Mall": 70817.49,
+      "Weston": 60929.74,
+      "Vineland": 35164.21,
+      "American Dream": 61551.63,
+      "Sawgrass": 89330.91,
+      "Aventura": 35543.65
+    },
+    "por_sucursal_anio_anterior": {
+      "Florida Mall": 78465.25,
+      "Weston": 66313.93,
+      "Vineland": 16900.54,
+      "American Dream": 66316.45,
+      "Sawgrass": 92793.18,
+      "Aventura": 37679.77
+    },
+    "cerrado": "2026-12-01T11:00:26+00:00"
   }
 }
