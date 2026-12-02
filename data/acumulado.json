@@ -1,12 +1,12 @@
 {
-  "month": "2026-11",
-  "last_date": "2026-11-30",
+  "month": "2026-12",
+  "last_date": "2026-12-01",
   "acumulado": {
-    "Florida Mall": 70817.49,
-    "Weston": 60929.74,
-    "Vineland": 35164.21,
-    "American Dream": 61551.63,
-    "Sawgrass": 89330.91,
-    "Aventura": 35543.65
+    "Florida Mall": 1931.94,
+    "Weston": 709.88,
+    "Vineland": 852.08,
+    "American Dream": 652.52,
+    "Sawgrass": 1752.65,
+    "Aventura": 631.73
   }
 }
