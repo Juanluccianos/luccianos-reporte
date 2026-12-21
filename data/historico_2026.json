@@ -5238,5 +5238,43 @@
       "bruta": 1480.54,
       "descuentos": 0.0
     }
+  },
+  "2026-12-20": {
+    "Florida Mall": {
+      "venta": 3981.71,
+      "tickets": 231,
+      "bruta": 3981.71,
+      "descuentos": 0.0
+    },
+    "Weston": {
+      "venta": 3637.29,
+      "tickets": 203,
+      "bruta": 3644.3,
+      "descuentos": 7.01
+    },
+    "Vineland": {
+      "venta": 2061.5,
+      "tickets": 149,
+      "bruta": 2061.5,
+      "descuentos": 0.0
+    },
+    "American Dream": {
+      "venta": 4184.12,
+      "tickets": 231,
+      "bruta": 4187.5,
+      "descuentos": 3.38
+    },
+    "Sawgrass": {
+      "venta": 6020.23,
+      "tickets": 378,
+      "bruta": 6034.17,
+      "descuentos": 13.94
+    },
+    "Aventura": {
+      "venta": 2102.6,
+      "tickets": 110,
+      "bruta": 2104.87,
+      "descuentos": 2.27
+    }
   }
 }
